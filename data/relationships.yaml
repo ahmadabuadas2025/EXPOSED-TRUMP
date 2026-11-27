@@ -89,3 +89,64 @@
 - {id: R-090, source: saudi-pif, target: p-gaza-plan, kind: inference, label: investor in Kushner's fund & party to regional diplomacy, claims: [C-060, C-029]}
 - {id: R-091, source: aryam, target: p-gaza-plan, kind: inference, label: WLF counterparty while Witkoff negotiates, claims: [C-060]}
 - {id: R-092, source: elbit-systems, target: jared-kushner, kind: inference, label: indirect exposure via Phoenix; no causal link shown, claims: [C-062]}
+
+# ═══ Release 0.2 ═══════════════════════════════════════════════════════════
+# ── market-moving announcements & war trading ────────────────────────────
+- {id: R-100, source: donald-trump, target: p-tariff-pause, kind: policy, label: "announced pause hours after \"great time to buy\" post", claims: [C-101]}
+- {id: R-101, source: house-financial-services-dems, target: p-tariff-pause, kind: oversight, label: asked SEC to probe trading around the pause, claims: [C-102]}
+- {id: R-102, source: donald-trump, target: p-iran-war, kind: policy, label: strikes, talks & ceasefire announcements, claims: [C-103, C-108]}
+- {id: R-103, source: senate-banking-dems, target: cftc, kind: oversight, label: asked CFTC to investigate pre-announcement oil trades, claims: [C-104]}
+- {id: R-104, source: ritchie-torres, target: us-sec, kind: oversight, label: asked SEC & CFTC for insider-trading probe, claims: [C-105]}
+- {id: R-105, source: cftc, target: p-iran-war, kind: oversight, label: reported probe of oil-futures trades, claims: [C-106]}
+- {id: R-106, source: donald-trump, target: p-maduro-op, kind: policy, label: ordered operation, claims: [C-107]}
+- {id: R-107, source: polymarket, target: p-maduro-op, kind: reported, label: $400K+ bet placed hours before, claims: [C-107]}
+- {id: R-108, source: polymarket, target: p-iran-war, kind: reported, label: fresh accounts won ~$1M before strikes, claims: [C-108]}
+- {id: R-109, source: donald-trump-jr, target: polymarket, kind: role, label: advisory board, claims: [C-109]}
+- {id: R-110, source: firm-1789-capital, target: polymarket, kind: ownership, label: investor, claims: [C-109]}
+- {id: R-111, source: donald-trump-jr, target: firm-1789-capital, kind: role, label: partner, claims: [C-109, C-125]}
+- {id: R-112, source: donald-trump-jr, target: kalshi, kind: role, label: strategic adviser (Jan 2025 – Nov 2026), claims: [C-109]}
+- {id: R-113, source: polymarket, target: donald-trump, kind: inference, label: son invested in a market that prices his decisions, claims: [C-110]}
+
+# ── pardons, enforcement & crypto ─────────────────────────────────────────
+- {id: R-114, source: donald-trump, target: changpeng-zhao, kind: policy, label: pardoned (Oct 2025), claims: [C-111]}
+- {id: R-115, source: changpeng-zhao, target: binance, kind: role, label: founder, claims: [C-111]}
+- {id: R-116, source: us-sec, target: justin-sun, kind: policy, label: fraud case paused (Feb 2025), claims: [C-112]}
+- {id: R-117, source: justin-sun, target: trump-memecoin, kind: business, label: top holder at May 2025 dinner, claims: [C-113]}
+- {id: R-118, source: donald-trump, target: trump-memecoin, kind: business, label: hosted dinner for top holders, claims: [C-113]}
+- {id: R-119, source: donald-trump, target: paul-walczak, kind: policy, label: pardoned (Apr 2025), claims: [C-114]}
+- {id: R-120, source: elizabeth-fago, target: donald-trump, kind: political, label: "fundraiser; reportedly at $1M-a-head dinner", claims: [C-114]}
+- {id: R-121, source: elizabeth-fago, target: paul-walczak, kind: family, label: mother, claims: [C-114]}
+- {id: R-122, source: eric-trump, target: american-bitcoin, kind: ownership, label: co-founder & shareholder, claims: [C-115]}
+- {id: R-123, source: donald-trump-jr, target: american-bitcoin, kind: ownership, label: co-founder & shareholder, claims: [C-115]}
+
+# ── trade, tariffs & foreign deals ────────────────────────────────────────
+- {id: R-124, source: vietnam, target: trump-organization, kind: policy, label: fast-tracked $1.5B golf project amid tariff talks, claims: [C-116]}
+- {id: R-125, source: trump-organization, target: kinhbac-city, kind: business, label: partner on Hanoi-area project, claims: [C-116]}
+- {id: R-126, source: donald-trump, target: vietnam, kind: policy, label: threatened 46% tariff, claims: [C-116]}
+- {id: R-127, source: world-liberty-financial, target: pakistan, kind: business, label: "LOI (Apr 2025); USD1 deal (Jan 2026)", claims: [C-117]}
+- {id: R-128, source: senate-finance, target: cantor-fitzgerald, kind: oversight, label: tariff-refund bets letter (Aug 2025), claims: [C-118]}
+- {id: R-129, source: senate-banking-dems, target: cantor-fitzgerald, kind: oversight, label: co-signed tariff-refund letter, claims: [C-118]}
+- {id: R-130, source: house-judiciary-dems, target: howard-lutnick, kind: oversight, label: records demand (Feb 2026), claims: [C-120]}
+- {id: R-131, source: howard-lutnick, target: cantor-fitzgerald, kind: role, label: "former CEO; sons now run firm", claims: [C-119]}
+- {id: R-132, source: donald-trump, target: howard-lutnick, kind: role, label: appointed Commerce Secretary, claims: [C-119]}
+- {id: R-133, source: howard-lutnick, target: us-commerce, kind: role, label: Secretary, claims: [C-121]}
+- {id: R-134, source: us-commerce, target: p-uae-chips, kind: policy, label: issued chip export licences, claims: [C-121]}
+- {id: R-135, source: p-uae-chips, target: g42, kind: policy, label: cleared for advanced Nvidia chips, claims: [C-121]}
+- {id: R-136, source: tahnoon, target: g42, kind: role, label: chairman, claims: [C-121]}
+
+# ── payments from companies with business before the government ─────────
+- {id: R-137, source: fcc, target: paramount, kind: policy, label: approved Skydance merger (Jul 2025), claims: [C-122]}
+- {id: R-138, source: donald-trump, target: melania-trump, kind: family, label: spouse, claims: [C-124]}
+- {id: R-139, source: donald-trump-jr, target: executive-branch-club, kind: ownership, label: co-owner, claims: [C-125]}
+- {id: R-140, source: zach-witkoff, target: executive-branch-club, kind: ownership, label: co-owner, claims: [C-125]}
+- {id: R-141, source: donald-trump, target: trump-library, kind: role, label: library named for him, claims: [C-122, C-123]}
+
+# ── drones, defence & war ─────────────────────────────────────────────────
+- {id: R-142, source: donald-trump-jr, target: unusual-machines, kind: ownership, label: "adviser; ~331,580 shares", claims: [C-126]}
+- {id: R-143, source: donald-trump, target: p-drone-eo, kind: policy, label: signed EO 14307 (Jun 2025), claims: [C-127]}
+- {id: R-144, source: us-dod, target: unusual-machines, kind: business, label: Army order for 3,500 drone motors (reported), claims: [C-127]}
+- {id: R-145, source: eric-trump, target: powerus, kind: ownership, label: indirect stake via American Ventures, claims: [C-128]}
+- {id: R-146, source: donald-trump-jr, target: powerus, kind: ownership, label: indirect stake via American Ventures, claims: [C-128]}
+- {id: R-147, source: unusual-machines, target: powerus, kind: ownership, label: "investor & supplier", claims: [C-128]}
+- {id: R-148, source: powerus, target: p-iran-war, kind: reported, label: pitching interceptors to Gulf states hit by Iran, claims: [C-128]}
+- {id: R-149, source: p-drone-eo, target: unusual-machines, kind: inference, label: family-held firm positioned to gain, claims: [C-129]}

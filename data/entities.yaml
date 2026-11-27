@@ -441,3 +441,313 @@
   country: US
   role: Department of Defense acceptance, May 2025; MOU July 2025.
   summary: Aircraft accepted as a gift to the US government for conversion to presidential use.
+
+# ═══ Release 0.2: conflicts of interest beyond Israel & the Gulf ═══════════
+
+# ── Foreign governments & actors ─────────────────────────────────────────
+- id: vietnam
+  name: Government of Vietnam
+  type: government
+  lane: 1
+  country: VN
+  role: Approved a Trump Organization golf and residential project in May 2025 while negotiating over US tariffs.
+  summary: Faced a threatened 46% US tariff in April 2025. Its deputy prime minister signed off on the $1.5 billion project, and the prime minister attended the groundbreaking with Eric Trump.
+
+- id: pakistan
+  name: Government of Pakistan
+  type: government
+  lane: 1
+  country: PK
+  role: Counterparty to World Liberty Financial agreements (April 2025 letter of intent; January 2026 USD1 memorandum).
+  summary: Its crypto council and finance ministry signed agreements with the Trump family's crypto venture, with Zach Witkoff signing for World Liberty.
+
+- id: justin-sun
+  name: Justin Sun
+  type: person
+  lane: 1
+  country: Foreign (Tron founder)
+  role: Founder of Tron; World Liberty Financial's largest reported token buyer and adviser; top $TRUMP memecoin holder at the May 2025 dinner.
+  summary: Faced an SEC civil fraud case that the SEC and Sun jointly asked a court to pause in February 2025, months after his World Liberty purchases.
+
+- id: changpeng-zhao
+  name: Changpeng Zhao ("CZ")
+  type: person
+  lane: 1
+  country: Foreign (Binance founder)
+  role: Founder and former CEO of Binance; pleaded guilty in the US to money-laundering-related violations; pardoned by Trump in October 2025.
+  summary: Binance had accepted World Liberty's USD1 stablecoin as payment for MGX's $2 billion investment in May 2025.
+
+- id: g42
+  name: G42
+  type: company
+  lane: 1
+  country: AE
+  role: Emirati AI company chaired by Sheikh Tahnoon bin Zayed.
+  summary: Received US approval in November 2025 to buy advanced Nvidia chips. Its chairman backs the entity that bought 49% of World Liberty Financial.
+
+# ── Companies & vehicles ─────────────────────────────────────────────────
+- id: cantor-fitzgerald
+  name: Cantor Fitzgerald
+  type: company
+  lane: 2
+  country: US
+  role: Wall Street firm founded and long run by Howard Lutnick; now run by his sons Brandon and Kyle.
+  summary: Reportedly explored buying companies' rights to tariff refunds in 2025. The firm says it never executed such a trade.
+
+- id: unusual-machines
+  name: Unusual Machines
+  type: company
+  lane: 2
+  country: US
+  role: Florida drone-parts maker; Donald Trump Jr. joined its advisory board with a shareholding in November 2024.
+  summary: Reported to have won a US Army order for drone motors after the June 2025 drone executive order.
+
+- id: powerus
+  name: Powerus
+  type: company
+  lane: 2
+  country: US
+  role: Florida drone start-up merging with Aureus Greenway; Eric Trump and Donald Trump Jr. hold an indirect stake via American Ventures.
+  summary: Pitching drone interceptors to Gulf states under Iranian attack and seeking Pentagon drone funding.
+
+- id: polymarket
+  name: Polymarket
+  type: company
+  lane: 2
+  country: US
+  role: Prediction market; Donald Trump Jr. sits on its advisory board and his firm 1789 Capital invested in it.
+  summary: Hosted large, well-timed bets on the Maduro operation and the Iran strikes that drew insider-trading questions.
+
+- id: kalshi
+  name: Kalshi
+  type: company
+  lane: 2
+  country: US
+  role: CFTC-regulated prediction market; Donald Trump Jr. was a strategic adviser from January 2025 until November 2026.
+  summary: Ended the advisory role after 1789 Capital invested in its rival, Polymarket.
+
+- id: firm-1789-capital
+  name: 1789 Capital
+  type: fund
+  lane: 2
+  country: US
+  role: Venture firm led by Omeed Malik, with Donald Trump Jr. as a partner.
+  summary: Invested in Polymarket. Malik is also a co-owner of the Executive Branch club.
+
+- id: paramount
+  name: Paramount Global (CBS)
+  type: company
+  lane: 2
+  country: US
+  role: Owner of CBS; settled Trump's "60 Minutes" lawsuit for $16 million in July 2025.
+  summary: Needed FCC approval for its $8 billion merger with Skydance, which came weeks after the settlement.
+
+- id: meta
+  name: Meta Platforms
+  type: company
+  lane: 2
+  country: US
+  role: Settled Trump's lawsuit over his 2021 account suspension for $25 million in January 2025.
+  summary: $22 million of the settlement was directed to Trump's presidential library fund.
+
+- id: alphabet
+  name: Alphabet / Google (YouTube)
+  type: company
+  lane: 2
+  country: US
+  role: Settled Trump's YouTube suspension lawsuit for $24.5 million in September 2025.
+  summary: Most of the money is reported to go toward the new White House ballroom via the Trust for the National Mall.
+
+- id: disney-abc
+  name: Disney / ABC News
+  type: company
+  lane: 2
+  country: US
+  role: Settled Trump's defamation suit over a George Stephanopoulos broadcast for $15 million (December 2024), plus legal fees.
+  summary: The settlement money went to Trump's future presidential library.
+
+- id: x-corp
+  name: X Corp. (formerly Twitter)
+  type: company
+  lane: 2
+  country: US
+  role: Settled Trump's account-suspension lawsuit for about $10 million (February 2025).
+  summary: Reported to have paid much of it to Trump directly. Owned by Elon Musk.
+
+- id: amazon
+  name: Amazon
+  type: company
+  lane: 2
+  country: US
+  role: Reportedly paid about $40 million to license a Melania Trump documentary (January 2025).
+  summary: Also donated $1 million to Trump's inaugural fund in the same period. Amazon did not confirm the licence fee.
+
+- id: american-bitcoin
+  name: American Bitcoin
+  type: company
+  lane: 2
+  country: US
+  role: Bitcoin miner formed in March 2025 by Eric Trump and Donald Trump Jr. with Hut 8 (80% Hut 8, 20% Trump side and early investors).
+  summary: Listed on Nasdaq on 3 September 2025 at a roughly $5 billion valuation.
+
+- id: trump-memecoin
+  name: $TRUMP memecoin
+  type: company
+  lane: 2
+  country: US
+  role: Trump-branded memecoin launched in January 2025.
+  summary: Top holders were offered a dinner with the President in May 2025. Analyses found most of the largest holders were likely foreign.
+
+- id: kinhbac-city
+  name: Kinhbac City Development
+  type: company
+  lane: 2
+  country: VN
+  role: Vietnamese developer partnering with the Trump Organization on a $1.5 billion golf and residential project outside Hanoi.
+  summary: Developer and investor in the project. The Trump Organization's role is brand and management.
+
+- id: trump-library
+  name: Trump presidential library fund
+  type: nonprofit
+  lane: 2
+  country: US
+  role: Fund for Donald Trump's future presidential library.
+  summary: Recipient of most of the ABC, Meta and Paramount settlement money. It is not Trump's personal account.
+
+- id: executive-branch-club
+  name: Executive Branch (club)
+  type: company
+  lane: 2
+  country: US
+  role: Private members' club in Georgetown, Washington DC, co-owned by Donald Trump Jr., Omeed Malik, Chris Buskirk, and Zach and Alex Witkoff.
+  summary: Founding membership was reported at $500,000. Its 2025 launch was attended by cabinet members.
+
+# ── Family & associates ──────────────────────────────────────────────────
+- id: melania-trump
+  name: Melania Trump
+  type: person
+  lane: 3
+  country: US
+  role: First Lady; subject of an Amazon-licensed documentary.
+  summary: The share of the reported $40 million licence fee that reaches her personally has not been disclosed.
+
+- id: elizabeth-fago
+  name: Elizabeth Fago
+  type: person
+  lane: 3
+  country: US
+  role: Republican fundraiser; mother of Paul Walczak.
+  summary: Reported by the New York Times to have attended a $1-million-a-head Mar-a-Lago dinner weeks before her son was pardoned.
+
+- id: paul-walczak
+  name: Paul Walczak
+  type: person
+  lane: 3
+  country: US
+  role: Former nursing-home executive convicted of tax crimes; pardoned by Trump in April 2025.
+  summary: The pardon spared him an 18-month sentence and about $4.4 million in restitution.
+
+# ── US government & policy ───────────────────────────────────────────────
+- id: howard-lutnick
+  name: Howard Lutnick
+  type: person
+  lane: 4
+  country: US
+  role: US Commerce Secretary (2025–); former chairman and CEO of Cantor Fitzgerald, now run by his sons.
+  summary: Central to tariff policy and chip-export decisions while his family's firm was reported to be exploring tariff-refund trades.
+
+- id: us-sec
+  name: US Securities and Exchange Commission
+  type: agency
+  lane: 4
+  country: US
+  role: Federal securities regulator.
+  summary: Paused its fraud case against Justin Sun in 2025. Received requests to investigate trading around Trump's posts.
+
+- id: cftc
+  name: Commodity Futures Trading Commission
+  type: agency
+  lane: 4
+  country: US
+  role: Federal regulator of futures and prediction markets; chaired by Michael S. Selig.
+  summary: Reported to be examining oil-futures trades placed shortly before Trump's Iran announcements in 2026.
+
+- id: us-commerce
+  name: US Department of Commerce
+  type: agency
+  lane: 4
+  country: US
+  role: Sets tariffs and issues export licences for advanced chips.
+  summary: Approved Nvidia chip sales to the UAE's G42 and Saudi Arabia's Humain in November 2025.
+
+- id: fcc
+  name: Federal Communications Commission
+  type: agency
+  lane: 4
+  country: US
+  role: Broadcast regulator.
+  summary: Approved the Paramount–Skydance merger 2–1 in July 2025, weeks after Paramount settled Trump's lawsuit.
+
+- id: senate-banking-dems
+  name: Senate Banking Committee Democrats (Warren)
+  type: legislature
+  lane: 4
+  country: US
+  role: Minority of the Senate Banking Committee, led by Sen. Elizabeth Warren.
+  summary: Asked the CFTC to investigate oil trades placed before Trump's Iran announcements, and co-signed the Cantor tariff letter.
+
+- id: house-financial-services-dems
+  name: House Financial Services Committee Democrats (Waters)
+  type: legislature
+  lane: 4
+  country: US
+  role: Minority of the House Financial Services Committee, led by Rep. Maxine Waters.
+  summary: Asked the SEC to examine possible insider trading around the April 2025 tariff pause.
+
+- id: ritchie-torres
+  name: Rep. Ritchie Torres
+  type: person
+  lane: 4
+  country: US
+  role: US Representative (D-NY).
+  summary: Asked the SEC and CFTC in April 2026 to investigate oil-futures trades placed before a Trump Iran announcement.
+
+- id: p-tariff-pause
+  name: 90-day tariff pause (9 Apr 2025)
+  type: policy
+  lane: 4
+  country: US
+  role: Trump's pause of most "reciprocal" tariffs, announced hours after he posted that it was "a great time to buy."
+  summary: Announced on Truth Social on 9 April 2025; markets rallied sharply.
+
+- id: p-iran-war
+  name: US strikes on Iran, talks & ceasefire (2026)
+  type: policy
+  lane: 4
+  country: US
+  role: US–Israeli strikes on Iran from 28 February 2026, then announcements on talks, a ceasefire and the Strait of Hormuz.
+  summary: Several announcements were preceded minutes or hours earlier by large, well-timed oil-futures and prediction-market trades.
+
+- id: p-maduro-op
+  name: Operation capturing Nicolás Maduro (Jan 2026)
+  type: policy
+  lane: 4
+  country: US
+  role: The US operation in early January 2026 that removed Venezuela's Nicolás Maduro from power.
+  summary: A new Polymarket account bet on his fall hours before the operation and made more than $400,000.
+
+- id: p-drone-eo
+  name: Executive Order 14307 "Unleashing American Drone Dominance" (Jun 2025)
+  type: policy
+  lane: 4
+  country: US
+  role: Directed agencies to prioritise US-made drones and accelerate domestic production.
+  summary: Drone companies in which Trump's sons hold stakes position themselves for the resulting Pentagon demand.
+
+- id: p-uae-chips
+  name: Advanced-chip export approvals for the UAE (2025–26)
+  type: policy
+  lane: 4
+  country: US
+  role: Commerce Department licences allowing Nvidia AI chip sales to the UAE, including to G42.
+  summary: Approved in October–November 2025 and reportedly eased further in 2026.

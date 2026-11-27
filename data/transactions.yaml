@@ -596,3 +596,181 @@
   claims: [C-052]
   dedupe_key: forbes-nw-2026
   hide_edge: true
+
+# ═══ Release 0.2 ═══════════════════════════════════════════════════════════
+
+- id: T-101
+  title: Justin Sun's World Liberty token purchases
+  from: justin-sun
+  to: world-liberty-financial
+  category: revenue
+  amount_low: 75000000
+  amount_high: 75000000
+  currency: USD
+  value_date: 2025-01
+  status: reported
+  beneficiary: world-liberty-financial
+  personal_benefit: partial
+  benefit_note: Token-sale revenue to WLF, a share of which flows to Trump family entities under WLF's terms. Trump's personal share of Sun's purchases is not established here. This may overlap with Trump's disclosed 2024 WLF income (T-020, C-045), so do not add the two.
+  claims: [C-112]
+  dedupe_key: sun-wlf-tokens
+
+- id: T-102
+  title: Market value of Eric Trump's American Bitcoin stake at listing
+  from: american-bitcoin
+  to: eric-trump
+  category: market-valuation
+  amount_low: 548000000
+  amount_high: 548000000
+  currency: USD
+  value_date: 2025-09-03
+  status: estimated
+  beneficiary: eric-trump
+  personal_benefit: partial
+  benefit_note: Bloomberg's one-day valuation of an unsold stake. A paper value, not income.
+  claims: [C-115]
+  dedupe_key: eric-abtc-stake-2025-09
+
+- id: T-103
+  title: Paramount settlement of the "60 Minutes" lawsuit
+  from: paramount
+  to: trump-library
+  category: legal-settlement
+  amount_low: 16000000
+  amount_high: 16000000
+  currency: USD
+  value_date: 2025-07
+  status: reported
+  beneficiary: trump-library
+  personal_benefit: unproven
+  benefit_note: Directed to the future presidential library and plaintiffs' legal costs, not reported as personal income.
+  claims: [C-122]
+  dedupe_key: paramount-settlement-2025
+
+- id: T-104
+  title: Meta settlement of Trump's suspension lawsuit
+  from: meta
+  to: trump-library
+  category: legal-settlement
+  amount_low: 25000000
+  amount_high: 25000000
+  currency: USD
+  value_date: 2025-01
+  status: reported
+  beneficiary: trump-library
+  personal_benefit: unproven
+  benefit_note: $22M of it goes to the library fund, and the rest to legal fees and other plaintiffs.
+  claims: [C-123]
+  dedupe_key: meta-settlement-2025
+
+- id: T-105
+  title: YouTube (Google) settlement of Trump's suspension lawsuit
+  from: alphabet
+  to: donald-trump
+  category: legal-settlement
+  amount_low: 24500000
+  amount_high: 24500000
+  currency: USD
+  value_date: 2025-09
+  status: reported
+  beneficiary: donald-trump
+  personal_benefit: unproven
+  benefit_note: The settlement notice directs $22M on Trump's behalf to the Trust for the National Mall for the White House ballroom.
+  claims: [C-123]
+  dedupe_key: youtube-settlement-2025
+
+- id: T-106
+  title: ABC News (Disney) defamation settlement
+  from: disney-abc
+  to: trump-library
+  category: legal-settlement
+  amount_low: 15000000
+  amount_high: 16000000
+  currency: USD
+  value_date: 2024-12
+  status: reported
+  beneficiary: trump-library
+  personal_benefit: unproven
+  benefit_note: $15M to the library fund, plus $1M in legal fees to Trump's lawyer's firm.
+  claims: [C-123]
+  dedupe_key: abc-settlement-2024
+
+- id: T-107
+  title: X Corp. settlement of Trump's suspension lawsuit
+  from: x-corp
+  to: donald-trump
+  category: legal-settlement
+  amount_low: 10000000
+  amount_high: 10000000
+  currency: USD
+  value_date: 2025-02
+  status: reported
+  beneficiary: donald-trump
+  personal_benefit: unproven
+  benefit_note: Reported (one source) as largely paid to Trump directly. Not confirmed by a filing reviewed here.
+  claims: [C-123]
+  dedupe_key: x-settlement-2025
+
+- id: T-108
+  title: Amazon licence fee for the Melania Trump documentary (reported)
+  from: amazon
+  to: melania-trump
+  category: revenue
+  amount_low: 40000000
+  amount_high: 40000000
+  currency: USD
+  value_date: 2025-01
+  status: reported
+  beneficiary: melania-trump
+  personal_benefit: unproven
+  benefit_note: The licence fee is paid to the production, and Melania Trump's personal share is undisclosed. Amazon has not confirmed the figure.
+  claims: [C-124]
+  dedupe_key: amazon-melania-doc
+
+- id: T-109
+  title: Restitution Paul Walczak no longer owes after his pardon
+  to: paul-walczak
+  category: potential-benefit
+  amount_low: 4400000
+  amount_high: 4400000
+  currency: USD
+  value_date: 2025-04
+  status: reported
+  beneficiary: paul-walczak
+  personal_benefit: none
+  benefit_note: A benefit to the pardoned man, not to Trump. Shown because of the reported fundraising sequence (C-114).
+  claims: [C-114]
+  dedupe_key: walczak-restitution
+  hide_edge: true
+
+- id: T-110
+  title: Value of Donald Trump Jr.'s Unusual Machines shares on appointment
+  from: unusual-machines
+  to: donald-trump-jr
+  category: market-valuation
+  amount_low: 4000000
+  amount_high: 4000000
+  currency: USD
+  value_date: 2024-11
+  status: estimated
+  beneficiary: donald-trump-jr
+  personal_benefit: partial
+  benefit_note: Approximate market value of 331,580 shares on appointment. Unrealized.
+  claims: [C-126]
+  dedupe_key: trumpjr-umac-shares-2024
+
+- id: T-111
+  title: Trump-branded golf project in Vietnam (investment value)
+  to: kinhbac-city
+  category: investment-capital
+  amount_low: 1500000000
+  amount_high: 1500000000
+  currency: USD
+  value_date: 2025-05
+  status: announced
+  beneficiary: kinhbac-city
+  personal_benefit: unproven
+  benefit_note: The project's total investment, mostly by the Vietnamese developer. The Trump Organization's fees are not disclosed.
+  claims: [C-116]
+  dedupe_key: vietnam-golf-project
+  hide_edge: true

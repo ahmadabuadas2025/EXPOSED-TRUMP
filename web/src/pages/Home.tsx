@@ -11,6 +11,9 @@ import { CLASSIFICATION, CLASSIFICATION_ORDER } from "../lib/vocab";
 const FEATURED = ["C-020", "C-021", "C-025", "C-026", "C-041", "C-043", "C-040", "C-034"];
 // What the evidence does not show is as important as what it does.
 const NOT_FOUND = ["C-061", "C-009", "C-005"];
+// Release 0.2: conflicts of interest beyond Israel and the Gulf. Well-timed trades,
+// pardons, tariffs, settlements and drones. Each is verified, corroborated or disputed.
+const BEYOND = ["C-103", "C-104", "C-108", "C-111", "C-116", "C-118", "C-119", "C-122", "C-123", "C-128"];
 
 const EXPLORE: { to: string; sticker: StickerName; title: string; text: string }[] = [
   { to: "/map", sticker: "map", title: "Map", text: "See who connects to whom, and why." },
@@ -78,10 +81,11 @@ export function Home() {
         <section className="grid items-center gap-6 pt-2 lg:grid-cols-[minmax(0,1fr)_400px]">
           <div>
             <h1 className="max-w-4xl font-serif text-4xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl">
-              Did US policy on Israel and the Gulf pay off for Donald Trump and his family?
+              Did Donald Trump's decisions as president pay off for him, his family and his friends?
             </h1>
             <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink2">
-              This map traces documented money, business ties and presidential decisions. It doesn't assume wrongdoing. Each finding is
+              This map traces documented money, business ties and presidential decisions: on Israel and the Gulf, and on war
+              announcements, tariffs, pardons, crypto, lawsuit settlements and defence contracts. It doesn't assume wrongdoing. Each finding is
               labelled by how well it's established and records what the evidence does not show.
             </p>
             <p className="mt-3 max-w-3xl text-sm text-muted">
@@ -131,6 +135,19 @@ export function Home() {
           {FEATURED.map((id) => <ClaimCard key={id} claim={claim.get(id)!} />)}
         </div>
         <Link to="/evidence" className="btn mt-4">See all {s.claims} findings</Link>
+      </section>
+
+      <section aria-labelledby="beyond-h">
+        <h2 id="beyond-h" className="font-serif text-2xl font-semibold text-ink">Beyond Israel: announcements, pardons, tariffs and war</h2>
+        <p className="mt-1 max-w-3xl text-sm text-ink2">
+          Large, well-timed trades placed minutes before market-moving posts. Pardons and paused cases for people tied to the
+          family's crypto business. Tariff talks that ran alongside Trump-branded deals. Settlement payments from companies with
+          mergers before regulators. Drone stakes held by the President's sons. Where the traders are unidentified or a link is
+          denied, the card says so.
+        </p>
+        <div className="mt-4 grid gap-3 md:grid-cols-2">
+          {BEYOND.map((id) => <ClaimCard key={id} claim={claim.get(id)!} />)}
+        </div>
       </section>
 
       <section aria-labelledby="nf-h">

@@ -821,3 +821,649 @@
   type: wire
   access: located
   accessed: 2026-10-22
+
+# ═══ Release 0.2 (26 Nov 2026): conflicts of interest beyond Israel & the Gulf ═══
+# Market-moving posts, war-related trading, prediction markets, pardons, tariffs,
+# lawsuit settlements, drones and defence. Reviewed = text retrieved and read 2026-11-26.
+
+- id: S-101
+  title: "Trump's social media post on stocks sparks questions about conflicts of interest"
+  publisher: NPR
+  url: https://www.npr.org/2025/04/10/nx-s1-5359104/trumps-social-media-post-on-stocks-sparks-questions-about-conflicts-of-interest
+  published: 2025-04-10
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-102
+  title: "\"Market manipulation\": Democrats scrutinize Trump's posts before tariff retreat"
+  publisher: Axios
+  url: https://www.axios.com/2025/04/10/trump-tariff-pause-market-manipulation
+  published: 2025-04-10
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-103
+  title: "Critics accuse Donald Trump of insider trading over tariffs"
+  publisher: PolitiFact
+  url: https://www.politifact.com/article/2025/apr/10/critics-donald-trump-of-insider-trading-tariffs/
+  published: 2025-04-10
+  type: fact-check
+  access: located
+  accessed: 2026-11-26
+
+- id: S-104
+  title: "Did Trump engage in insider trading? Experts say he's unlikely to have legal troubles"
+  publisher: PBS NewsHour
+  url: https://www.pbs.org/newshour/politics/did-trump-engage-in-insider-trading-experts-say-hes-unlikely-to-have-legal-troubles
+  published: 2025-04
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-105
+  title: "Warren, Whitehouse Probe Suspicious Oil Trades Surrounding Trump Iran Announcements"
+  publisher: U.S. Senate Committee on Banking, Housing, and Urban Affairs (Minority)
+  url: https://www.banking.senate.gov/newsroom/minority/warren-whitehouse-probe-suspicious-oil-trades-surrounding-trump-iran-announcements
+  published: 2026-04-10
+  type: congressional
+  access: reviewed
+  accessed: 2026-11-26
+  note: Letter from Sens. Warren and Whitehouse to CFTC Chairman Michael S. Selig.
+
+- id: S-106
+  title: "Rep. Torres Demands SEC and CFTC Investigate Suspicious Oil Futures Trade Made Ahead of Trump Iran Announcement"
+  publisher: Office of Rep. Ritchie Torres
+  url: https://ritchietorres.house.gov/posts/rep-torres-demands-sec-and-cftc-investigate-suspicious-oil-futures-trade-made-ahead-of-trump-iran-announcement
+  published: 2026-04-08
+  type: congressional
+  access: reviewed
+  accessed: 2026-11-26
+  note: Refers to a "March 22nd" Truth Social post; the Senate letter (S-105) dates it March 23.
+
+- id: S-107
+  title: "Oil trades surged just before Trump's post on Iran talks. Some experts are suspicious."
+  publisher: CBS News
+  url: https://www.cbsnews.com/news/insider-trading-oil-futures-trump-iran-post/
+  published: 2026-03
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-108
+  title: "Regulators are reportedly zeroing in on suspicious trades ahead of market-moving Trump post"
+  publisher: CNBC
+  url: https://www.cnbc.com/2026/04/15/regulators-reportedly-zeroing-in-on-suspicious-trades-ahead-of-trump-post.html
+  published: 2026-04-15
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-109
+  title: "Feds probe oil futures trades ahead of Trump Iran, Strait of Hormuz announcements"
+  publisher: News 3 Las Vegas (Sinclair National Desk)
+  url: https://news3lv.com/news/nation-world/feds-probe-oil-futures-trades-ahead-of-trump-iran-strait-of-hormuz-announcements-prices-trading-activity-report
+  published: 2026
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+  repeats: Sinclair National Desk
+
+- id: S-110
+  title: "A $400,000 profit on Maduro's capture raises insider trading questions on Polymarket"
+  publisher: NPR
+  url: https://npr.org/2026/01/05/nx-s1-5667232/polymarket-maduro-bet-insider-trading
+  published: 2026-01-05
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-111
+  title: "Polymarket user made $400K on Maduro capture bets, raising insider trading suspicion"
+  publisher: Fortune
+  url: https://fortune.com/2026/01/05/polymarket-user-400k-maduro-capture-bets-insider-trading-suspicion/
+  published: 2026-01-05
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-112
+  title: "Someone made a huge profit predicting Maduro's capture. Here's what happened"
+  publisher: Axios
+  url: https://www.axios.com/2026/01/03/maduro-capture-bets-trade-prediction-markets
+  published: 2026-01-03
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-113
+  title: "Fresh accounts netted $1 million on Polymarket hours before US airstrikes on Iran: Bubblemaps"
+  publisher: The Block
+  url: https://www.theblock.co/post/391650/fresh-accounts-netted-1-million-on-polymarket-hours-before-us-airstrikes-on-iran-bubblemaps
+  published: 2026-03
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-114
+  title: "Polymarket saw $529M traded on bets tied to bombing of Iran"
+  publisher: TechCrunch
+  url: https://techcrunch.com/2026/03/01/polymarket-saw-529m-traded-on-bets-tied-to-bombing-of-iran/
+  published: 2026-03-01
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-115
+  title: "Large Polymarket, Wall Street bets on Trump's war news under scrutiny"
+  publisher: Al Jazeera
+  url: https://aljazeera.com/news/2026/3/25/large-polymarket-wall-street-bets-on-trumps-war-news-under-scrutiny
+  published: 2026-03-25
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-116
+  title: "Firm linked to Trump Jr. invests millions in Polymarket"
+  publisher: KOMO News (Sinclair National Desk)
+  url: https://komonews.com/news/nation-world/trump-jr-1789-capital-polymarket-kalshi-predictionmarkets-betting-florida-money-economy
+  published: 2025-08
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+  repeats: Sinclair National Desk
+
+- id: S-117
+  title: "Kalshi ends Trump Jr.'s advisory role after Polymarket investment"
+  publisher: WJLA (Sinclair National Desk)
+  url: https://wjla.com/news/nation-world/kalshi-ends-trump-jrs-advisory-role-after-polymarket-investment
+  published: 2026-11
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+  repeats: Sinclair National Desk
+
+- id: S-118
+  title: "Donald Trump Jr. and the Kalshi–Polymarket overlap"
+  publisher: Front Office Sports
+  url: https://frontofficesports.com/donald-trump-jr-kalshi-polymarket/
+  published: 2026
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+  note: Title paraphrased from the search listing; the page carries an unrelated date stamp.
+
+- id: S-119
+  title: "Donald Trump Jr Cut Loose by $40 Billion Kalshi as Rival Investment Sparks Conflict of Interest"
+  publisher: International Business Times UK
+  url: https://www.ibtimes.co.uk/donald-trump-jr-kalshi-polymarket-conflict-1831954
+  published: 2026-11
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-120
+  title: "Trump pardons Binance founder Changpeng Zhao"
+  publisher: PBS NewsHour (Associated Press)
+  url: https://www.pbs.org/newshour/politics/trump-pardons-binance-founder-changpeng-zhao
+  published: 2025-10-23
+  type: wire
+  access: located
+  accessed: 2026-11-26
+  repeats: Associated Press
+
+- id: S-121
+  title: "Is Trump's pardon of Binance boss Changpeng Zhao a conflict of interest?"
+  publisher: Al Jazeera
+  url: https://aljazeera.com/news/2025/10/24/is-trumps-pardon-of-binance-boss-changpeng-zhao-a-conflict-of-interest
+  published: 2025-10-24
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-122
+  title: "Trump pardon of crypto billionaire sparks concerns over his use of the pardon power (60 Minutes transcript)"
+  publisher: CBS News
+  url: https://www.cbsnews.com/amp/news/trump-pardon-of-crypto-billionaire-sparks-concerns-over-use-of-pardon-power-60-minutes-transcript
+  published: 2025
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-123
+  title: "Addressing Trump's claims about the pardon of Binance founder"
+  publisher: FactCheck.org
+  url: https://www.factcheck.org/2025/11/addressing-trumps-claims-about-the-pardon-of-binance-founder
+  published: 2025-11
+  type: fact-check
+  access: located
+  accessed: 2026-11-26
+
+- id: S-124
+  title: "Wyden, Warren Probe Lutnick Firm's Potential Conflicts of Interest Related to Massive Tariff Bets"
+  publisher: U.S. Senate Committee on Finance (Ranking Member)
+  url: https://www.finance.senate.gov/ranking-members-news/wyden-warren-probe-lutnick-firms-potential-conflicts-of-interest-related-to-massive-tariff-bets
+  published: 2025-08-14
+  type: congressional
+  access: reviewed
+  accessed: 2026-11-26
+  note: Letter to Brandon Lutnick, Chairman and CEO of Cantor Fitzgerald.
+
+- id: S-125
+  title: "Ranking Member Raskin Demands Records From Secretary Lutnick, Son Over Appearance of Tariff Profiteering"
+  publisher: House Judiciary Committee Democrats
+  url: https://democrats-judiciary.house.gov/media-center/press-releases/ranking-member-raskin-demands-records-from-secretary-lutnick-son-over-appearance-of-tariff-profiteering
+  published: 2026-02-27
+  type: congressional
+  access: reviewed
+  accessed: 2026-11-26
+
+- id: S-126
+  title: "Howard Lutnick's old firm did not, in fact, profit from Supreme Court tariff ruling"
+  publisher: Semafor
+  url: https://www.semafor.com/article/02/20/2026/cantor-fitzgerald-howard-lutnicks-old-firm-did-not-profit-from-supreme-court-tariff-ruling
+  published: 2026-02-20
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-127
+  title: "The winners of the Supreme Court tariff ruling: hedge funds creating a $100 billion secondary market in refunds"
+  publisher: Fortune
+  url: https://fortune.com/2026/03/07/winners-supreme-court-tariff-ruling-hedge-funds-creating-100-billion-secondary-market-refunds-brandon-howard-lutnick/
+  published: 2026-03-07
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-128
+  title: "Trump memecoin dinner: Justin Sun and other top holders"
+  publisher: Fortune
+  url: https://fortune.com/crypto/2025/05/12/trump-memecoin-dinner-justin-sun-memecore-kain-warwick
+  published: 2025-05-12
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-129
+  title: "Trump memecoin's top holders are mostly foreign crypto traders"
+  publisher: Bloomberg
+  url: https://www.bloomberg.com/graphics/2025-trump-memecoin-foreign-crypto-traders
+  published: 2025-05
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-130
+  title: "Trump memecoin dinner guests"
+  publisher: Citation Needed (Molly White)
+  url: https://www.citationneeded.news/trump-memecoin-dinner-guests/
+  published: 2025-05
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-131
+  title: "Tron founder Justin Sun says he's the top Trump meme coin holder"
+  publisher: NBC Miami (CNBC)
+  url: https://www.nbcmiami.com/news/business/money-report/tron-founder-justin-sun-says-hes-the-top-trump-meme-coin-holder/3618787/
+  published: 2025-05
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+  repeats: CNBC
+
+- id: S-132
+  title: "SEC Halts Fraud Prosecution of Chinese Crypto Bro Whose Purchases Enriched Trump"
+  publisher: Mother Jones
+  url: https://www.motherjones.com/politics/2025/02/sec-fraud-prosecution-chinese-crypto-entrepreneur-justin-sun-donald-trump-world-liberty-financial-tokens/
+  published: 2025-02
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-133
+  title: "SEC and Justin Sun look to 'explore a potential resolution'"
+  publisher: The Block
+  url: https://www.theblock.co/news/business/2025-02-26-sec-and-justin-sun-look-to-explore-a-potential-resolution-343635
+  published: 2025-02-26
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-134
+  title: "House Democrats press SEC over pausing Justin Sun case, citing 'pay-to-play' concerns"
+  publisher: The Block
+  url: https://www.theblock.co/news/regulation/2026-01-15-house-democrats-press-sec-justin-sun-case-385864
+  published: 2026-01-15
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-135
+  title: "Justin Sun's $10M settlement closes SEC case amid Trump-linked investment scrutiny"
+  publisher: Finance Magnates
+  url: https://www.financemagnates.com/trending/justin-suns-10m-settlement-closes-sec-case-amid-trump-linked-investment-scrutiny
+  published: 2026-03
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+  note: Single report; settlement terms not confirmed elsewhere in this register.
+
+- id: S-136
+  title: "Donald Trump Jr.'s drone company and the Pentagon"
+  publisher: The Intercept
+  url: https://theintercept.com/2025/07/28/donald-trump-jr-son-drones-unusual-machines/
+  published: 2025-07-28
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+  note: Title paraphrased from the URL slug.
+
+- id: S-137
+  title: "Drone company's stock soars after it appoints Donald Trump Jr. to advisory board"
+  publisher: NBC News
+  url: https://www.nbcnews.com/business/rcna181987
+  published: 2024-11-27
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-138
+  title: "Trump Jr.-backed Unusual Machines wins Pentagon drone contract"
+  publisher: DroneXL
+  url: https://dronexl.co/2025/10/25/trump-jr-unusual-machines-pentagon-drone-contract
+  published: 2025-10-25
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-139
+  title: "Trump's sons invest in companies vying to fill gaps in US drone industry"
+  publisher: Military Times (Associated Press)
+  url: https://www.militarytimes.com/news/your-military/2026/03/10/trumps-sons-invest-in-companies-vying-to-fill-gaps-in-us-drone-industry/
+  published: 2026-03-10
+  type: wire
+  access: located
+  accessed: 2026-11-26
+  repeats: Associated Press
+
+- id: S-140
+  title: "Company backed by Trump sons looks to sell drone interceptors to Gulf states being attacked by Iran"
+  publisher: PBS NewsHour (Associated Press)
+  url: https://www.pbs.org/newshour/politics/company-backed-by-trump-sons-looks-to-sell-drone-interceptors-to-gulf-states-being-attacked-by-iran
+  published: 2026-03
+  type: wire
+  access: located
+  accessed: 2026-11-26
+  repeats: Associated Press
+
+- id: S-141
+  title: "Trump Family's Defense Investments Grow With New Drone Deal"
+  publisher: Bloomberg
+  url: https://www.bloomberg.com/news/articles/2026-03-09/trump-family-s-defense-investments-grow-with-a-new-drone-deal
+  published: 2026-03-09
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-142
+  title: "Paramount settles Trump's lawsuit over 60 Minutes Kamala Harris interview"
+  publisher: NPR
+  url: https://www.npr.org/2025/07/02/nx-s1-5290171/trump-lawsuit-paramount-cbs-60-minutes-kamala-harris
+  published: 2025-07-02
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-143
+  title: "FCC approves Paramount's $8 billion deal with Skydance, capping months of turmoil"
+  publisher: PBS NewsHour (Associated Press)
+  url: https://www.pbs.org/newshour/economy/fcc-approves-paramounts-8-billion-deal-with-skydance-capping-months-of-turmoil
+  published: 2025-07-24
+  type: wire
+  access: located
+  accessed: 2026-11-26
+  repeats: Associated Press
+
+- id: S-144
+  title: "Paramount Settles Trump's '60 Minutes' Suit for $16 Million"
+  publisher: Bloomberg Law
+  url: https://news.bloomberglaw.com/ip-law/paramount-settles-trumps-60-minutes-suit-for-16-million-1
+  published: 2025-07
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-145
+  title: "Meta agrees to pay $25 million settlement to Trump over Jan. 6 suspension lawsuit"
+  publisher: PBS NewsHour (Associated Press)
+  url: https://www.pbs.org/newshour/politics/meta-agrees-to-pay-25-million-settlement-to-trump-over-jan-6-suspension-lawsuit
+  published: 2025-01-29
+  type: wire
+  access: located
+  accessed: 2026-11-26
+  repeats: Associated Press
+
+- id: S-146
+  title: "Meta agrees to pay $25 million to settle Trump lawsuit"
+  publisher: NBC News
+  url: https://www.nbcnews.com/tech/tech-news/meta-agrees-pay-25-million-settle-trump-lawsuit-rcna189918
+  published: 2025-01-29
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-147
+  title: "Google to Pay $24.5 Million to End Trump Jan. 6 Ban Lawsuit"
+  publisher: Bloomberg Law
+  url: https://news.bloomberglaw.com/us-law-week/google-to-pay-24-5-million-to-end-trump-lawsuit-over-jan-6-ban
+  published: 2025-09-29
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-148
+  title: "YouTube to pay $24.5 million to settle lawsuit over Trump's account suspension after Jan. 6 attack"
+  publisher: PBS NewsHour (Associated Press)
+  url: https://www.pbs.org/newshour/nation/youtube-to-pay-24-5-million-to-settle-lawsuit-over-trumps-account-suspension-after-jan-6-attack
+  published: 2025-09-29
+  type: wire
+  access: located
+  accessed: 2026-11-26
+  repeats: Associated Press
+
+- id: S-149
+  title: "YouTube, Disney and Meta have all settled. Inside President Trump's $90-million payday"
+  publisher: The Spokesman-Review
+  url: https://www.spokesman.com/stories/2025/oct/01/youtube-disney-and-meta-have-all-settled-inside-pr/
+  published: 2025-10-01
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-150
+  title: "The Trump Organization has been approved for a $1.5 billion golf resort in Vietnam"
+  publisher: Fortune
+  url: https://fortune.com/2025/05/16/trump-organization-vietnam-golf-resort/
+  published: 2025-05-16
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-151
+  title: "Trump Organization breaks ground on $1.5 billion golf club in Vietnam"
+  publisher: NBC News
+  url: https://www.nbcnews.com/world/asia/trump-organization-breaks-ground-15-billion-golf-club-vietnam-rcna208169
+  published: 2025-05-21
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-152
+  title: "Vietnam bypassing its own laws to fast-track $1.5B Trump golf resort amid tariffs threat, report says"
+  publisher: The Independent (via Yahoo News)
+  url: https://www.yahoo.com/news/vietnam-bypassing-own-laws-fast-175733614.html
+  published: 2025
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+  repeats: The New York Times
+
+- id: S-153
+  title: "Trump-backed crypto venture partners with Pakistan Crypto Council to boost blockchain adoption"
+  publisher: Dawn
+  url: https://www.dawn.com/news/1906732
+  published: 2025-04
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-154
+  title: "Trump's World Liberty Financial partners with Pakistan Crypto Council"
+  publisher: Cointelegraph
+  url: https://cointelegraph.com/news/trump-world-liberty-financial-partners-with-pakistan-crypto-council
+  published: 2025-04
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-155
+  title: "Exclusive: Pakistan to partner with affiliate of Trump family's World Liberty Financial on USD1 stablecoin"
+  publisher: Reuters (via Yahoo Finance)
+  url: https://finance.yahoo.com/news/exclusive-pakistan-partner-world-liberty-062318246.html
+  published: 2026-01
+  type: wire
+  access: located
+  accessed: 2026-11-26
+  repeats: Reuters
+
+- id: S-156
+  title: "Statement on UAE and Saudi Chip Exports"
+  publisher: U.S. Department of Commerce
+  url: https://commerce.gov/news/press-releases/2025/11/statement-uae-and-saudi-chip-exports
+  published: 2025-11
+  type: government
+  access: blocked
+  accessed: 2026-11-26
+  note: Retrieval refused with HTTP 403 on 2026-11-26.
+
+- id: S-157
+  title: "US approves export of Nvidia AI chips to UAE and Saudi Arabia"
+  publisher: The National
+  url: https://www.thenationalnews.com/future/technology/2025/11/20/uae-ai-nvidia-chips-us/
+  published: 2025-11-20
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-158
+  title: "US govt eases AI chip export controls on UAE following country's support in Iran war"
+  publisher: DatacenterDynamics
+  url: https://www.datacenterdynamics.com/en/news/us-govt-eases-ai-chip-export-controls-on-uae-following-countrys-support-in-iran-war/
+  published: 2026
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-159
+  title: "Trump lifts the ban on chip exports to the UAE, despite the risk from China"
+  publisher: Il Foglio
+  url: https://www.ilfoglio.it/en/economy/2026/07/16/news/trump-lifts-the-ban-on-chip-exports-to-the-uae-despite-the-risk-from-china--402331
+  published: 2026-07-16
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-160
+  title: "Trump Pardons Criminal Whose Mom Attended Mar-a-Lago Fundraiser"
+  publisher: Rolling Stone
+  url: https://www.rollingstone.com/politics/politics-news/trump-pardons-paul-walczak-mother-fundraiser-1235348794/
+  published: 2025-05-27
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+  repeats: The New York Times
+
+- id: S-161
+  title: "Trump pardons former nursing home CEO convicted of tax crimes"
+  publisher: Becker's Hospital Review
+  url: https://www.beckershospitalreview.com/post-acute/trump-pardons-former-nursing-home-ceo-convicted-of-tax-crimes/
+  published: 2025-04
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-162
+  title: "Donald Trump Jr. co-founds new private members club, Executive Branch, with a $500,000 fee"
+  publisher: NBC News
+  url: https://www.nbcnews.com/business/personal-finance/donald-trump-jr-cofounds-new-private-club-executive-branch-500k-fee-rcna203569
+  published: 2025-04
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-163
+  title: "MAGA's coming clubhouse: Executive Branch"
+  publisher: Axios
+  url: https://www.axios.com/2025/04/28/magas-coming-clubhouse-executive-branch
+  published: 2025-04-28
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-164
+  title: "Melania Trump documentary scores massive Amazon payday"
+  publisher: Puck
+  url: https://puck.news/melania-trump-documentary-scores-massive-amazon-payday/?lctg=75845185
+  published: 2025-01-07
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-165
+  title: "Amazon paid $40 million for the rights to a Melania Trump documentary directed by an alleged abuser"
+  publisher: Salon
+  url: https://salon.com/2025/01/07/paid-40-million-for-the-rights-to-a-melania-documentary-directed-by-an-alleged-abuser
+  published: 2025-01-07
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+  repeats: Puck
+
+- id: S-166
+  title: "Trumps cash in on crypto anew as American Bitcoin shares surge"
+  publisher: Bloomberg
+  url: https://www.bloomberg.com/news/articles/2025-09-03/trumps-cash-in-on-crypto-anew-as-american-bitcoin-shares-surge
+  published: 2025-09-03
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-167
+  title: "Trump-backed crypto firm American Bitcoin notches $5 billion valuation in Nasdaq debut"
+  publisher: Fortune
+  url: https://fortune.com/crypto/2025/09/03/american-bitcoin-nasdaq-trading-eric-donald-trump-jr-hut-8
+  published: 2025-09-03
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-168
+  title: "Polymarket bets on US-Iran ceasefire appear to suggest insider trading"
+  publisher: The Times of Israel
+  url: https://www.timesofisrael.com/polymarket-bets-on-us-iran-ceasefire-appear-to-suggest-insider-trading/amp/
+  published: 2026-04
+  type: journalism
+  access: located
+  accessed: 2026-11-26
+
+- id: S-169
+  title: "Stocks soar: Why Trump faces scrutiny over tariff pause timing"
+  publisher: Al Jazeera
+  url: https://www.aljazeera.com/news/2025/4/10/stocks-soar-why-trump-faces-scrutiny-over-tariff-pause-timing
+  published: 2025-04-10
+  type: journalism
+  access: located
+  accessed: 2026-11-26

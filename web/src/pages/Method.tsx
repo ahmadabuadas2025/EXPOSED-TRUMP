@@ -24,8 +24,9 @@ export function Method() {
       <header>
         <PageTitle sticker="method">Methodology</PageTitle>
         <p className="mt-3 text-lg text-ink2">
-          This project tests a question: did Trump's position, decisions and policies on Israel and the Gulf benefit him, his family
-          or their businesses? It doesn't assume the answer. Findings are allowed to support, qualify or contradict that question,
+          This project tests a question: did Trump's position, decisions and policies benefit him, his family, his associates
+          or their businesses? Release 0.1 covered Israel and the Gulf. Release 0.2 adds market-moving announcements and war-related
+          trading, prediction markets, pardons and enforcement, tariffs, corporate settlements and defence contracts. It doesn't assume the answer. Findings are allowed to support, qualify or contradict that question,
           and several here contradict it.
         </p>
       </header>

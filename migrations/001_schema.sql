@@ -9,7 +9,7 @@ CREATE TYPE amount_category AS ENUM (
   'revenue', 'profit', 'investment-capital', 'asset-value', 'net-worth-estimate', 'loan-principal',
   'contract-value', 'government-expenditure', 'market-valuation', 'realized-gain',
   'unrealized-appreciation', 'potential-benefit', 'sale-proceeds', 'political-contribution',
-  'charitable-donation', 'in-kind-gift', 'proposed-funding');
+  'charitable-donation', 'in-kind-gift', 'proposed-funding', 'legal-settlement');
 
 CREATE TABLE source (
   id          text PRIMARY KEY,

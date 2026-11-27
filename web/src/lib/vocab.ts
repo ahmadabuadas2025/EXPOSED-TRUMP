@@ -45,6 +45,12 @@ export const TOPIC: Record<string, string> = {
   crypto: "Crypto",
   oversight: "Oversight",
   "political-money": "Political money",
+  "market-moving": "Market-moving announcements",
+  "war-profits": "War, defense & drones",
+  "prediction-markets": "Prediction markets",
+  "pardons": "Pardons & enforcement",
+  "trade-tariffs": "Trade & tariffs",
+  "media-settlements": "Corporate settlements & payments",
 };
 
 // Edge styling: colour = kind (fixed categorical order from the dataviz palette),
@@ -98,6 +104,7 @@ export const CATEGORY: Record<string, { label: string; desc: string }> = {
   "charitable-donation": { label: "Charitable donation", desc: "Gift to a nonprofit." },
   "in-kind-gift": { label: "In-kind gift", desc: "A gift of property, valued by estimate." },
   "proposed-funding": { label: "Proposed funding", desc: "A proposal or threshold — no money moved." },
+  "legal-settlement": { label: "Legal settlement", desc: "Money paid to resolve a lawsuit — often directed to a library fund or project, not personal income." },
 };
 
 export const BENEFIT: Record<string, { label: string; desc: string }> = {
@@ -115,4 +122,5 @@ export const BENEFIT: Record<string, { label: string; desc: string }> = {
 export const ADDITIVE = new Set([
   "revenue", "profit", "investment-capital", "loan-principal", "contract-value", "government-expenditure",
   "realized-gain", "sale-proceeds", "political-contribution", "charitable-donation", "in-kind-gift", "asset-value",
+  "legal-settlement",
 ]);

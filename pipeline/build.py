@@ -47,7 +47,7 @@ TX_CATEGORIES = {
     "revenue", "profit", "investment-capital", "asset-value", "net-worth-estimate", "loan-principal",
     "contract-value", "government-expenditure", "market-valuation", "realized-gain",
     "unrealized-appreciation", "potential-benefit", "sale-proceeds", "political-contribution",
-    "charitable-donation", "in-kind-gift", "proposed-funding",
+    "charitable-donation", "in-kind-gift", "proposed-funding", "legal-settlement",
 }
 TX_STATUS = {"paid", "committed", "disclosed", "reported", "estimated", "proposed", "announced"}
 PERSONAL_BENEFIT = {"proven", "partial", "unproven", "none"}

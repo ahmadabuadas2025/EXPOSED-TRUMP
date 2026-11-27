@@ -946,3 +946,619 @@
     - id: S-012
       locator: Stake value (see C-026)
   related: [C-025, C-026, C-027, C-029]
+
+# ═══ Release 0.2 — Market-moving announcements & war-related trading ═══════
+# Timing is not proof. Each finding below records who traded only where a source
+# says so; where traders are unidentified, the claim says that.
+
+- id: C-101
+  track: policy
+  title: Trump posted "a great time to buy" hours before pausing his tariffs
+  statement: At 9:37 a.m. on April 9, 2025, Trump posted on Truth Social "THIS IS A GREAT TIME TO BUY!!! DJT". Less than four hours later he announced a 90-day pause on most of the tariffs he had imposed days earlier, and stock markets surged. Reporting noted that call-option volume spiked shortly before the announcement.
+  topics: [market-moving, trade-tariffs]
+  regions: [United States]
+  entities: [donald-trump, p-tariff-pause]
+  event_date: 2025-04-09
+  classification: corroborated
+  connection: policy-decision
+  confidence: high
+  limitations: Establishes the timing of the post and the pause. No document reviewed shows that Trump, his family or his aides traded on advance knowledge. Securities-law experts quoted in coverage said a public post urging people to buy is unlikely, on its own, to be insider trading. "DJT" is both Trump's initials and the ticker of Trump Media & Technology Group.
+  responses: Sen. John Cornyn rejected the allegations of market manipulation or insider trading.
+  sources:
+    - id: S-101
+      locator: NPR, April 10, 2025
+    - id: S-102
+      locator: Axios, April 10, 2025
+    - id: S-169
+      locator: Al Jazeera explainer
+    - id: S-104
+      locator: PBS NewsHour, expert comment
+  related: [C-102]
+
+- id: C-102
+  track: oversight
+  title: Democrats asked the SEC to investigate trading around the tariff pause
+  statement: Rep. Maxine Waters, the top Democrat on the House Financial Services Committee, wrote to SEC Chair Paul Atkins asking for an investigation into possible insider trading and market manipulation around the April 9, 2025 tariff pause. Sen. Adam Schiff asked whether anyone had bought or sold stocks and "profit[ed] at the public's expense," and Sen. Elizabeth Warren said there was "at least enough smoke" for an independent inquiry.
+  topics: [market-moving, oversight]
+  regions: [United States]
+  entities: [house-financial-services-dems, us-sec, p-tariff-pause]
+  event_date: 2025-04-10
+  classification: corroborated
+  connection: plausible-unproven
+  confidence: medium
+  limitations: A request for an investigation is not a finding. This register found no record that the SEC opened a formal inquiry or reached any conclusion.
+  sources:
+    - id: S-102
+      locator: Axios
+    - id: S-103
+      locator: PolitiFact
+  related: [C-101]
+
+- id: C-103
+  track: financial
+  title: About $500M in oil futures traded minutes before Trump's Iran-talks post
+  statement: CBS News reported that roughly $500 million to $580 million in Brent and WTI crude futures changed hands about 15 minutes before Trump's March 23, 2026 Truth Social post about talks with Iran, with volume at that hour about nine times the norm. Oil prices fell sharply after the post. Similar surges in bets on falling prices were reported before the April 7 ceasefire announcement (about $950 million), the April 17 Strait of Hormuz reopening (about $760 million) and the April 21 ceasefire extension (about $430 million).
+  topics: [market-moving, war-profits]
+  regions: [United States, Iran]
+  entities: [p-iran-war, donald-trump]
+  event_date: 2026-03-23
+  classification: corroborated
+  connection: plausible-unproven
+  confidence: medium
+  limitations: The traders have not been publicly identified, and nothing reviewed connects them to Trump, his family or any official. Figures differ between outlets and describe trading volume, not profit. Experts quoted by CBS noted the trades could be coincidental.
+  sources:
+    - id: S-107
+      locator: CBS News, March 2026
+    - id: S-108
+      locator: CNBC, April 15, 2026
+    - id: S-109
+      locator: Sinclair National Desk report
+  related: [C-104, C-105, C-106]
+
+- id: C-104
+  track: oversight
+  title: Senators Warren and Whitehouse asked the CFTC to investigate the Iran oil trades
+  statement: On April 10, 2026, Sens. Elizabeth Warren and Sheldon Whitehouse wrote to CFTC Chairman Michael S. Selig asking the agency to investigate unusual oil-futures trading just before the administration's March 23 and April 7, 2026 announcements on the Iran conflict. They described a recurring pattern that could involve misuse of material nonpublic government information and asked for answers by April 30.
+  topics: [market-moving, war-profits, oversight]
+  regions: [United States, Iran]
+  entities: [senate-banking-dems, cftc, p-iran-war]
+  event_date: 2026-04-10
+  classification: verified
+  connection: plausible-unproven
+  confidence: high
+  limitations: Verifies the letter and its request. The letter is not evidence of who traded, and it states concerns rather than findings.
+  sources:
+    - id: S-105
+      locator: Senate Banking Minority press release and letter, April 10, 2026
+      quote: "This pattern raises serious questions about whether there has been recurring misappropriation"
+  related: [C-103, C-106]
+
+- id: C-105
+  track: oversight
+  title: Rep. Torres asked the SEC and CFTC to open a formal insider-trading investigation
+  statement: On April 8, 2026, Rep. Ritchie Torres asked the chairs of the SEC and CFTC to open a formal investigation into oil, energy and equity futures trades made minutes before Trump's post delaying military action against Iran. He cited reports of more than $500 million in crude futures bets and asked for beneficial-ownership trading records.
+  topics: [market-moving, war-profits, oversight]
+  regions: [United States, Iran]
+  entities: [ritchie-torres, us-sec, cftc, p-iran-war]
+  event_date: 2026-04-08
+  classification: verified
+  connection: plausible-unproven
+  confidence: high
+  limitations: A congressman's request, not a finding. Torres dates the post March 22, while the Senate letter dates it March 23.
+  sources:
+    - id: S-106
+      locator: Rep. Torres press release, April 8, 2026
+      quote: "This occurrence may constitute one of the largest instances of insider trading in history."
+  related: [C-103, C-104]
+
+- id: C-106
+  track: oversight
+  title: The CFTC, and reportedly the Justice Department, are examining the oil trades
+  statement: CNBC reported in April 2026 that regulators were scrutinising trades on venues run by CME Group and Intercontinental Exchange ahead of Trump's Iran posts. Later reporting said the Justice Department was also involved and that the well-timed bets on falling oil prices made traders about $2.6 billion in total.
+  topics: [market-moving, war-profits, oversight]
+  regions: [United States]
+  entities: [cftc, p-iran-war]
+  event_date: 2026-04-15
+  classification: reported
+  connection: plausible-unproven
+  confidence: low
+  limitations: The investigations are known only from press reports citing unnamed people. The $2.6 billion profit figure is unverified here. No charges were found as of November 26, 2026.
+  sources:
+    - id: S-108
+      locator: CNBC
+    - id: S-109
+      locator: Sinclair National Desk
+  related: [C-103, C-104]
+
+- id: C-107
+  track: financial
+  title: A new Polymarket account made $400,000+ betting on Maduro's fall hours before the US operation
+  statement: An anonymous Polymarket account created in December 2025, with no betting history outside Venezuela markets, staked roughly $30,000–$34,000 that Nicolás Maduro would be out of power and collected more than $400,000 (Fortune put the payout at $436,759.61) after the US operation that captured him in early January 2026. Its final wager reportedly landed at 9:58 p.m. ET, hours before the operation.
+  topics: [prediction-markets, war-profits]
+  regions: [Venezuela, United States]
+  entities: [polymarket, p-maduro-op, donald-trump]
+  event_date: 2026-01-03
+  classification: corroborated
+  connection: plausible-unproven
+  confidence: medium
+  limitations: The trader is unidentified. NPR noted it is impossible to tell from public data whether the trader was lucky or had access to classified deliberations. The CFTC did not say whether it was investigating.
+  sources:
+    - id: S-110
+      locator: NPR, January 5, 2026
+    - id: S-111
+      locator: Fortune, January 5, 2026
+    - id: S-112
+      locator: Axios, January 3, 2026
+  related: [C-108, C-109]
+
+- id: C-108
+  track: financial
+  title: Freshly created Polymarket accounts won about $1M betting on the Iran strikes hours ahead
+  statement: The on-chain analytics firm Bubblemaps identified six Polymarket accounts, most created and funded within 24 hours of the attack, that together earned about $1 million by buying "yes" shares on a US strike on Iran by February 28, 2026, hours before US and Israeli strikes began. More than $529 million was traded on strike-related contracts. Similar clusters were later reported betting on a US–Iran ceasefire.
+  topics: [prediction-markets, war-profits]
+  regions: [Iran, United States]
+  entities: [polymarket, p-iran-war]
+  event_date: 2026-02-28
+  classification: corroborated
+  connection: plausible-unproven
+  confidence: medium
+  limitations: The account holders are unidentified and no one has been charged. A pattern of well-timed bets is not proof of insider trading.
+  sources:
+    - id: S-113
+      locator: The Block, citing Bubblemaps
+    - id: S-114
+      locator: TechCrunch, March 1, 2026
+    - id: S-115
+      locator: Al Jazeera, March 25, 2026
+    - id: S-168
+      locator: Times of Israel, ceasefire bets
+  related: [C-107, C-109]
+
+- id: C-109
+  track: financial
+  title: Donald Trump Jr. advises Polymarket, and his firm invested in it, while he also advised Kalshi
+  statement: Donald Trump Jr. became a strategic adviser to the prediction market Kalshi in January 2025, with an equity stake reportedly worth about $300,000. His venture firm, 1789 Capital, then invested in rival Polymarket, and he joined Polymarket's advisory board in August 2025. Reports put 1789's investment anywhere from "double-digit millions" to about $300 million. Kalshi ended his role in November 2026. Sens. Warren and Merkley reportedly wrote to the White House counsel about his overlapping interests.
+  topics: [prediction-markets, family-finance]
+  regions: [United States]
+  entities: [donald-trump-jr, firm-1789-capital, polymarket, kalshi]
+  event_date: 2025-08
+  classification: corroborated
+  connection: financial-relationship
+  confidence: medium
+  limitations: Two of the outlets cited (KOMO, WJLA) are Sinclair stations and count as one origin. The size of 1789's investment is disputed between outlets. Trump Jr. holds no government post, and nothing reviewed shows he influenced CFTC decisions.
+  responses: A spokesman for Trump Jr. said the Polymarket investment "doesn't change anything" about his Kalshi role. Kalshi said his work was on marketing, not regulation, and called the overlap an "optics issue."
+  sources:
+    - id: S-116
+      locator: KOMO / Sinclair
+    - id: S-117
+      locator: WJLA / Sinclair
+    - id: S-118
+      locator: Front Office Sports
+    - id: S-119
+      locator: IBTimes UK
+  related: [C-107, C-108, C-110]
+
+- id: C-110
+  track: analysis
+  title: "Inference: the President's son has a stake in markets where people bet on the President's decisions"
+  statement: Prediction markets such as Polymarket and Kalshi list contracts on US military action, tariffs and other presidential decisions. Donald Trump Jr. advises Polymarket, and his firm invested in it, so the President's family gains from trading volume on markets whose outcomes the President himself decides. Some of that volume came from apparently well-informed bets placed hours before military operations.
+  topics: [prediction-markets, war-profits, family-finance]
+  regions: [United States]
+  entities: [donald-trump-jr, polymarket, donald-trump]
+  event_date: 2026
+  classification: inference
+  connection: plausible-unproven
+  confidence: low
+  limitations: An analytical inference. No evidence reviewed shows that Trump Jr., 1789 Capital or Polymarket's management placed, facilitated or knew of any of the suspicious bets, or that platform revenue from them reached him.
+  sources:
+    - id: S-116
+      locator: 1789 Capital investment
+    - id: S-110
+      locator: Maduro bet
+    - id: S-113
+      locator: Iran-strike bets
+  related: [C-107, C-108, C-109]
+
+# ═══ Release 0.2 — Pardons, enforcement and crypto ═══════════════════════
+
+- id: C-111
+  track: policy
+  title: Trump pardoned Binance founder Changpeng Zhao after Binance helped launch the family's stablecoin
+  statement: On October 23, 2025, Trump pardoned Changpeng Zhao, who had pleaded guilty to anti-money-laundering violations at Binance and served a prison sentence. Earlier that year Binance had accepted World Liberty Financial's USD1 stablecoin as payment for MGX's $2 billion investment in the exchange, and USD1 was issued on Binance's blockchain and promoted to its users. CBS's 60 Minutes reported that Zhao applied for a pardon around the same time.
+  topics: [pardons, crypto, trump-finance]
+  regions: [United States, UAE]
+  entities: [donald-trump, changpeng-zhao, binance, world-liberty-financial]
+  event_date: 2025-10-23
+  classification: corroborated
+  connection: plausible-unproven
+  confidence: medium
+  limitations: Establishes the pardon and the business ties. No document reviewed shows that the pardon was granted in exchange for Binance's support for USD1.
+  responses: The White House said neither the President nor his family has engaged in conflicts of interest. World Liberty's lawyer said the company "has never assisted in, facilitated, or influenced a decision on Mr. Zhao's presidential pardon." Binance's lawyer said Zhao did not act as facilitator between MGX and World Liberty. Trump said he did not know Zhao and acted at the request of others.
+  sources:
+    - id: S-120
+      locator: AP via PBS NewsHour
+    - id: S-121
+      locator: Al Jazeera
+    - id: S-122
+      locator: CBS 60 Minutes transcript
+    - id: S-123
+      locator: FactCheck.org
+  related: [C-047]
+
+- id: C-112
+  track: oversight
+  title: The SEC paused its fraud case against Justin Sun after his $75M in World Liberty purchases
+  statement: Justin Sun became World Liberty Financial's largest investor in November 2024, buying $30 million of its tokens and later raising the total to $75 million, and became an adviser. On February 26, 2025 the SEC and Sun jointly asked a federal court to pause the SEC's civil fraud and market-manipulation case against him and his companies to "explore a potential resolution", and the court agreed. In January 2026 House Democrats pressed the SEC over the pause, citing "pay-to-play" concerns. A later report said the case closed with a $10 million settlement by one of his companies.
+  topics: [pardons, crypto, oversight]
+  regions: [United States]
+  entities: [justin-sun, us-sec, world-liberty-financial]
+  event_date: 2025-02-26
+  classification: corroborated
+  connection: plausible-unproven
+  confidence: medium
+  limitations: The new SEC leadership paused or dropped many crypto cases in 2025, not only Sun's. The settlement is known from a single report (S-135). Mother Jones's estimate of what Sun's purchases earned Trump was not verified here.
+  responses: Sun has disputed the SEC's allegations, arguing the agency was applying US law to predominantly foreign conduct.
+  sources:
+    - id: S-132
+      locator: Mother Jones, February 2025
+    - id: S-133
+      locator: The Block, February 26, 2025 (joint motion)
+    - id: S-134
+      locator: The Block, January 15, 2026
+    - id: S-135
+      locator: Finance Magnates
+  related: [C-045, C-113]
+
+- id: C-113
+  track: financial
+  title: Trump hosted a dinner for top buyers of his memecoin, most of them likely foreign
+  statement: In May 2025 Trump hosted a dinner at his Virginia golf club for the 220 largest holders of the $TRUMP memecoin, with extra access for the top 25. Bloomberg found that all but six of the top 25 used exchanges closed to US residents, and Molly White's analysis estimated that 73% of the qualifying holders were likely outside the US. Justin Sun's wallet topped the leaderboard with about $18 million of the coin.
+  topics: [crypto, trump-finance]
+  regions: [United States]
+  entities: [donald-trump, trump-memecoin, justin-sun]
+  event_date: 2025-05-22
+  classification: corroborated
+  connection: financial-relationship
+  confidence: medium
+  limitations: Holders' nationalities are inferred from exchange use and wallet activity, not confirmed identities, and the full guest list was not released. This register has not established how much of the purchases reached Trump-affiliated entities.
+  sources:
+    - id: S-129
+      locator: Bloomberg graphics analysis
+    - id: S-130
+      locator: Citation Needed
+    - id: S-128
+      locator: Fortune, May 12, 2025
+    - id: S-131
+      locator: CNBC via NBC Miami
+  related: [C-112]
+
+- id: C-114
+  track: policy
+  title: Trump pardoned a tax cheat weeks after his mother attended a $1M-a-head dinner
+  statement: The New York Times reported that Trump pardoned former nursing-home executive Paul Walczak in April 2025, about three weeks after Walczak's mother, Republican fundraiser Elizabeth Fago, attended a Mar-a-Lago "candlelight dinner" priced at $1 million per person. Walczak's pardon application cited his mother's political fundraising. He had been convicted of failing to pay more than $10.9 million in taxes and sentenced to 18 months, and the pardon also relieved him of about $4.4 million in restitution.
+  topics: [pardons, political-money]
+  regions: [United States]
+  entities: [donald-trump, paul-walczak, elizabeth-fago]
+  event_date: 2025-04-23
+  classification: reported
+  connection: plausible-unproven
+  confidence: medium
+  limitations: The dinner link rests on one originating report (NYT, via Rolling Stone). How much Fago gave is not known, and the reporting shows sequence, not that the dinner caused the pardon.
+  sources:
+    - id: S-160
+      locator: Rolling Stone, citing NYT, May 27, 2025
+    - id: S-161
+      locator: Becker's Hospital Review, the pardon itself
+
+- id: C-115
+  track: financial
+  title: Eric and Don Jr.'s bitcoin-mining firm went public at about $5 billion
+  statement: In March 2025 Eric Trump and Donald Trump Jr. formed American Bitcoin with the miner Hut 8, which took 80% while the Trump side and early investors held 20%. The company raised $220 million in June 2025 and began trading on Nasdaq on September 3, 2025 at a valuation of about $5 billion. Bloomberg put Eric Trump's stake at about $548 million that day.
+  topics: [crypto, family-finance]
+  regions: [United States]
+  entities: [eric-trump, donald-trump-jr, american-bitcoin]
+  event_date: 2025-09-03
+  classification: corroborated
+  connection: economic-benefit
+  confidence: medium
+  limitations: The $548 million is a one-day market value of an unsold stake, and it moves with the share price. The firm benefits from an administration that is openly pro-crypto, but this register cites no specific decision that favoured it.
+  sources:
+    - id: S-166
+      locator: Bloomberg, September 3, 2025
+    - id: S-167
+      locator: Fortune, September 3, 2025
+
+# ═══ Release 0.2 — Trade, tariffs and foreign deals ═════════════════════════
+
+- id: C-116
+  track: financial
+  title: Vietnam fast-tracked a $1.5B Trump golf project while negotiating over a 46% tariff
+  statement: In May 2025, while Vietnam was trying to avert a threatened 46% US tariff, its deputy prime minister approved a $1.5 billion golf and residential project by the Trump Organization and its Vietnamese partner outside Hanoi. Prime Minister Pham Minh Chinh attended the groundbreaking with Eric Trump and reportedly said his visit "motivated us to expedite this project." The New York Times reported that the project skipped usual environmental reviews and cut short a public comment period.
+  topics: [trade-tariffs, trump-finance]
+  regions: [Vietnam]
+  entities: [vietnam, trump-organization, eric-trump, kinhbac-city, donald-trump]
+  event_date: 2025-05-16
+  classification: corroborated
+  connection: plausible-unproven
+  confidence: medium
+  limitations: The $1.5 billion is the project's investment value, much of it the developer's, not income to the Trump Organization. No document reviewed shows the tariff talks were changed because of the project.
+  responses: A White House spokesperson told the Times that "All of the president's trade discussions are totally unrelated to the Trump Organization."
+  sources:
+    - id: S-150
+      locator: Fortune, May 16, 2025
+    - id: S-151
+      locator: NBC News, groundbreaking
+    - id: S-152
+      locator: The Independent, citing NYT
+
+- id: C-117
+  track: financial
+  title: Pakistan signed two crypto deals with World Liberty, signed for WLF by the envoy's son
+  statement: In April 2025 the Pakistan Crypto Council signed a letter of intent with World Liberty Financial on stablecoins, DeFi and asset tokenisation. Zach Witkoff, son of US envoy Steve Witkoff, signed for WLF. In January 2026 Reuters reported that Pakistan would partner with a World Liberty affiliate on the USD1 stablecoin. A government photo showed Witkoff signing with Finance Minister Muhammad Aurangzeb while the prime minister and army chief stood behind them.
+  topics: [crypto, trump-finance]
+  regions: [Pakistan]
+  entities: [pakistan, world-liberty-financial, zach-witkoff]
+  event_date: 2025-04
+  classification: corroborated
+  connection: financial-relationship
+  confidence: medium
+  limitations: No deal value was disclosed. No document reviewed ties the agreements to a specific US decision on Pakistan.
+  responses: Steve Witkoff's office said he is "taking steps to divest from World Liberty Financial, notwithstanding his ability and willingness to recuse."
+  sources:
+    - id: S-153
+      locator: Dawn, April 2025
+    - id: S-154
+      locator: Cointelegraph, April 2025
+    - id: S-155
+      locator: Reuters exclusive, January 2026
+  related: [C-049]
+
+- id: C-118
+  track: oversight
+  title: Senators asked the Commerce Secretary's family firm about bets on tariff refunds
+  statement: On August 14, 2025, Sens. Ron Wyden and Elizabeth Warren wrote to Brandon Lutnick, chairman and CEO of Cantor Fitzgerald, about reports that the firm had offered to buy companies' rights to refunds of tariffs set by his father, Commerce Secretary Howard Lutnick. Those refunds would pay out if courts struck the tariffs down. The letter asked eight questions, including about any communications with the Executive Branch.
+  topics: [trade-tariffs, oversight]
+  regions: [United States]
+  entities: [senate-finance, senate-banking-dems, cantor-fitzgerald, howard-lutnick]
+  event_date: 2025-08-14
+  classification: verified
+  connection: plausible-unproven
+  confidence: high
+  limitations: Verifies the letter. Whether Cantor executed any such trades is disputed (see C-119).
+  sources:
+    - id: S-124
+      locator: Senate Finance Committee letter, August 14, 2025
+      quote: "the firm’s actions raise obvious conflict-of-interest and insider dealing concerns"
+  related: [C-119, C-120]
+
+- id: C-119
+  track: financial
+  title: Cantor Fitzgerald explored buying tariff-refund rights, then said it never traded them
+  statement: Wired, as cited by members of Congress and Fortune, reported that in 2025 Cantor Fitzgerald offered importers about 20–30% of the duties they had paid in exchange for their claims to future refunds if the courts struck down Trump's tariffs. Howard Lutnick, who shapes tariff policy as Commerce Secretary, had handed the firm to his sons and placed his stake in a trust for his children. The Supreme Court later ruled against the tariffs.
+  topics: [trade-tariffs, family-finance]
+  regions: [United States]
+  entities: [cantor-fitzgerald, howard-lutnick, donald-trump]
+  event_date: 2025-07
+  classification: disputed
+  connection: plausible-unproven
+  confidence: low
+  limitations: Cantor says it never executed a trade, and Semafor reported that it did not profit from the Supreme Court ruling. Whether any refund rights were bought is unresolved.
+  responses: Cantor said it "has never executed any transactions or taken any position on tariffs refund claims," and that a salesman "erroneously" believed the firm would approve the business.
+  sources:
+    - id: S-127
+      locator: Fortune, March 7, 2026
+    - id: S-126
+      locator: Semafor, February 20, 2026
+    - id: S-124
+      locator: Senate Finance letter (describes the reports)
+  related: [C-118, C-120]
+
+- id: C-120
+  track: oversight
+  title: Rep. Raskin demanded Cantor's tariff-refund records from Lutnick and his son
+  statement: On February 27, 2026, House Judiciary Ranking Member Jamie Raskin demanded records from Commerce Secretary Howard Lutnick and Cantor Fitzgerald Chairman Brandon Lutnick. He sought records of Cantor's tariff-refund transactions, communications with the Secretary or White House officials, internal legal analyses and ethics reviews, and asked whether the firm had used nonpublic information on the tariffs' legal weakness.
+  topics: [trade-tariffs, oversight]
+  regions: [United States]
+  entities: [house-judiciary-dems, howard-lutnick, cantor-fitzgerald]
+  event_date: 2026-02-27
+  classification: verified
+  connection: plausible-unproven
+  confidence: high
+  limitations: A minority request for records. It does not establish that any trade or misuse of information occurred.
+  sources:
+    - id: S-125
+      locator: House Judiciary Democrats press release, February 27, 2026
+      quote: "Ranking Member Raskin is demanding records related to Cantor Fitzgerald's tariff-refund transactions"
+  related: [C-118, C-119]
+
+- id: C-121
+  track: policy
+  title: The US cleared advanced Nvidia chips for the UAE firm chaired by World Liberty's backer
+  statement: In November 2025 the Commerce Department cleared G42, the Emirati AI company chaired by Sheikh Tahnoon bin Zayed, and Saudi Arabia's Humain to buy up to the equivalent of 35,000 Nvidia Blackwell (GB300) chips, subject to security and reporting requirements. The approvals followed an October 2025 batch of licences that excluded G42, and controls were reported eased further in 2026. Tahnoon backs Aryam Investment 1, which the Wall Street Journal reported bought 49% of World Liberty Financial days before the inauguration (C-048).
+  topics: [gulf-business, crypto, oversight]
+  regions: [UAE, United States]
+  entities: [us-commerce, p-uae-chips, g42, tahnoon, uae, howard-lutnick]
+  event_date: 2025-11
+  classification: corroborated
+  connection: plausible-unproven
+  confidence: medium
+  limitations: The Commerce statement itself returned HTTP 403. No document reviewed links the chip decisions to the World Liberty stake. Sen. Warren has called the decision "corrupt", which is an allegation, not a finding.
+  sources:
+    - id: S-157
+      locator: The National, November 20, 2025
+    - id: S-158
+      locator: DatacenterDynamics
+    - id: S-159
+      locator: Il Foglio, July 16, 2026
+    - id: S-156
+      locator: Commerce statement (blocked)
+  related: [C-048, C-047]
+
+# ═══ Release 0.2 — Payments from companies with business before the government ═
+
+- id: C-122
+  track: financial
+  title: Paramount paid Trump $16M, then got FCC approval for its merger three weeks later
+  statement: In early July 2025 Paramount agreed to pay $16 million to settle Trump's lawsuit over a 60 Minutes interview with Kamala Harris, with the money going to his future presidential library and legal costs. Paramount needed FCC approval for its roughly $8 billion merger with Skydance, which the FCC granted 2–1 on July 24, 2025, after Skydance committed to measures including a CBS ombudsman. Trump later said he expected about $20 million more from the new owners.
+  topics: [media-settlements, trump-finance]
+  regions: [United States]
+  entities: [paramount, fcc, donald-trump, trump-library]
+  event_date: 2025-07-02
+  classification: corroborated
+  connection: plausible-unproven
+  confidence: medium
+  limitations: The money is directed mainly to a library fund, not to Trump personally. No document reviewed shows the FCC conditioned approval on the settlement. Trump's claim of $20 million more is unconfirmed.
+  responses: Paramount said the settlement did not include an apology and was separate from the merger review.
+  sources:
+    - id: S-142
+      locator: NPR, July 2, 2025
+    - id: S-143
+      locator: AP via PBS, July 24, 2025
+    - id: S-144
+      locator: Bloomberg Law
+  related: [C-123]
+
+- id: C-123
+  track: financial
+  title: Meta, YouTube, ABC and X paid about $75M to settle Trump's lawsuits
+  statement: Four other media and technology companies settled lawsuits Trump had brought against them. ABC News (Disney) agreed to $15 million for his library plus $1 million in legal fees in December 2024. Meta paid $25 million in January 2025, $22 million of it for the library. X paid about $10 million in February 2025. Google's YouTube agreed to $24.5 million in September 2025, with $22 million going toward the new White House ballroom. With Paramount (C-122), the total is about $90 million.
+  topics: [media-settlements, trump-finance]
+  regions: [United States]
+  entities: [meta, alphabet, disney-abc, x-corp, donald-trump, trump-library]
+  event_date: 2025-09-29
+  classification: corroborated
+  connection: financial-relationship
+  confidence: high
+  limitations: Most of the money goes to a library fund or the ballroom project, not to Trump's personal accounts. The reported share of X's payment made to Trump directly comes from one source. A settlement is not an admission of liability.
+  sources:
+    - id: S-145
+      locator: AP via PBS, Meta
+    - id: S-146
+      locator: NBC News, Meta
+    - id: S-147
+      locator: Bloomberg Law, Google filing
+    - id: S-148
+      locator: AP via PBS, YouTube
+    - id: S-149
+      locator: Spokesman-Review overview
+  related: [C-122]
+
+- id: C-124
+  track: financial
+  title: Amazon reportedly paid $40M for a Melania Trump documentary
+  statement: Puck reported in January 2025, citing three people familiar with the deal, that Amazon paid about $40 million to license a documentary about Melania Trump and a follow-up docuseries, outbidding Disney and Paramount. Amazon also donated $1 million to Trump's inaugural fund in the same period.
+  topics: [media-settlements, family-finance]
+  regions: [United States]
+  entities: [amazon, melania-trump, donald-trump]
+  event_date: 2025-01-07
+  classification: reported
+  connection: financial-relationship
+  confidence: low
+  limitations: Single origin (Puck), with Salon restating it. Amazon did not confirm the price, and the share reaching Melania Trump personally is not disclosed. A licence fee for a film is a commercial transaction, not a gift.
+  sources:
+    - id: S-164
+      locator: Puck, January 7, 2025
+    - id: S-165
+      locator: Salon, restating Puck
+
+- id: C-125
+  track: financial
+  title: Don Jr. co-owns a $500,000-a-seat DC club launched with cabinet members
+  statement: Donald Trump Jr. co-founded Executive Branch, a private members' club in Georgetown, with 1789 Capital's Omeed Malik, Chris Buskirk, and Steve Witkoff's sons Zach and Alex. Founding membership was reported at $500,000. Its launch was attended by at least half a dozen members of the administration, including cabinet secretaries.
+  topics: [family-finance, political-money]
+  regions: [United States]
+  entities: [donald-trump-jr, executive-branch-club, zach-witkoff, firm-1789-capital]
+  event_date: 2025-04-28
+  classification: corroborated
+  connection: financial-relationship
+  confidence: medium
+  limitations: Membership fees go to the club, not the government. Later reporting gave a lower initiation fee for new members, and the membership list is not public.
+  sources:
+    - id: S-162
+      locator: NBC News
+    - id: S-163
+      locator: Axios, April 28, 2025
+
+# ═══ Release 0.2 — Drones, defence and war ═══════════════════════════════════
+
+- id: C-126
+  track: financial
+  title: Don Jr. took a stake in drone-parts maker Unusual Machines before the inauguration
+  statement: On November 27, 2024, Unusual Machines appointed Donald Trump Jr. to its advisory board. He held 331,580 shares, valued at roughly $4 million, and the stock soared on the news.
+  topics: [war-profits, family-finance]
+  regions: [United States]
+  entities: [donald-trump-jr, unusual-machines]
+  event_date: 2024-11-27
+  classification: corroborated
+  connection: financial-relationship
+  confidence: medium
+  limitations: The share value is a point-in-time market value. The company's own filings were not retrieved for this release.
+  sources:
+    - id: S-137
+      locator: NBC News, November 27, 2024
+    - id: S-136
+      locator: The Intercept, July 2025
+  related: [C-127, C-128]
+
+- id: C-127
+  track: policy
+  title: After Trump's drone order, the Army ordered parts from Don Jr.'s drone company
+  statement: On June 6, 2025, Trump signed Executive Order 14307, "Unleashing American Drone Dominance," directing agencies to prioritise US-made drones. In October 2025 the US Army ordered 3,500 drone motors and other components from Unusual Machines, in which Donald Trump Jr. holds shares, and said it would order another 20,000 parts the next year.
+  topics: [war-profits, family-finance]
+  regions: [United States]
+  entities: [donald-trump, p-drone-eo, us-dod, unusual-machines, donald-trump-jr]
+  event_date: 2025-10
+  classification: reported
+  connection: plausible-unproven
+  confidence: medium
+  limitations: The contract value was not established here. Reporting notes there is no public evidence that Unusual Machines received preferential treatment because of Trump Jr.
+  responses: A spokesperson for Trump Jr. said he had not contacted anyone in the administration about the company or the contract.
+  sources:
+    - id: S-138
+      locator: DroneXL, October 25, 2025
+    - id: S-136
+      locator: The Intercept (executive order context)
+  related: [C-126, C-128]
+
+- id: C-128
+  track: financial
+  title: Trump's sons back a drone start-up pitching interceptors to Gulf states hit by Iran
+  statement: Eric Trump and Donald Trump Jr. hold an indirect stake, through the fund American Ventures, in Powerus, a Florida drone start-up merging with golf-course operator Aureus Greenway. Filings show American Ventures expected a 9.9% stake in the combined company. In March 2026, during the US–Iran war, Powerus said it was pitching drone interceptors to Gulf countries under Iranian attack, and it is targeting $1.1 billion the Pentagon set aside for drones. Unusual Machines is both an investor in and a supplier to Powerus.
+  topics: [war-profits, family-finance]
+  regions: [United States, Gulf, Iran]
+  entities: [eric-trump, donald-trump-jr, powerus, unusual-machines, p-iran-war]
+  event_date: 2026-03-10
+  classification: corroborated
+  connection: financial-relationship
+  confidence: medium
+  limitations: Powerus has not been shown to have won a Pentagon contract, and its quadcopter did not make the leaderboard in a recent round of the Pentagon's Drone Dominance programme.
+  responses: Powerus executives and spokespeople for the brothers say they are passive investors with no operational role, and Powerus denied any conflict.
+  sources:
+    - id: S-139
+      locator: AP via Military Times, March 10, 2026
+    - id: S-140
+      locator: AP via PBS NewsHour
+    - id: S-141
+      locator: Bloomberg, March 9, 2026
+  related: [C-126, C-127, C-129]
+
+- id: C-129
+  track: analysis
+  title: "Inference: Trump's sons hold stakes in companies positioned to gain from his military decisions"
+  statement: Taken together, C-126 to C-128 show Trump's sons holding equity in drone companies whose demand is driven by the President's own decisions, from the 2025 drone executive order to the 2026 Iran war, in which the Gulf states those companies sell to came under attack. Their financial interest therefore rises with the military policies their father directs.
+  topics: [war-profits, family-finance]
+  regions: [United States, Gulf]
+  entities: [donald-trump, donald-trump-jr, eric-trump, unusual-machines, powerus, p-drone-eo, p-iran-war]
+  event_date: 2026
+  classification: inference
+  connection: plausible-unproven
+  confidence: low
+  limitations: An analytical inference. It does not claim that any military decision was made to benefit the companies, and no evidence reviewed shows that.
+  sources:
+    - id: S-141
+      locator: Bloomberg — "Trump family's defense investments grow"
+    - id: S-136
+      locator: The Intercept
+    - id: S-140
+      locator: AP via PBS
+  related: [C-126, C-127, C-128]
